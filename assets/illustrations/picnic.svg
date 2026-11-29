@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9D8E6"/><stop offset="1" stop-color="#EAF1F7"/></linearGradient></defs>
+  <rect width="400" height="260" fill="url(#sky)"/>
+  <circle cx="332" cy="52" r="22" fill="#FF6B57" opacity=".85"/>
+  <rect y="178" width="400" height="82" fill="#1F6C8C"/>
+  <path d="M0 192q25-9 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0" fill="none" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="3"/>
+  <path d="M0 214q25-9 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0" fill="none" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="3"/>
+  <path d="M120 142H280L262 212H138Z" fill="#D9B77E"/><path d="M128 162H272M132 182H268M136 200H264" stroke="#B8935A" stroke-width="4"/>
+  <path d="M150 142Q150 82 200 82Q250 82 250 142" fill="none" stroke="#B8935A" stroke-width="9"/><path d="M130 142L164 112L206 142Z" fill="#FF6B57"/><path d="M180 142L226 106L268 142Z" fill="#FFFFFF" opacity=".9"/>
+  <ellipse cx="248" cy="130" rx="30" ry="9" transform="rotate(-24 248 130)" fill="#E9B561"/>
+</svg>

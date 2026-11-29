@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6D9B8"/><stop offset="1" stop-color="#FCEFD9"/></linearGradient></defs>
+  <rect width="400" height="260" fill="url(#sky)"/>
+  <circle cx="332" cy="52" r="22" fill="#FF6B57" opacity=".85"/>
+  <rect y="178" width="400" height="82" fill="#12918F"/>
+  <path d="M0 192q25-9 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0" fill="none" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="3"/>
+  <path d="M0 214q25-9 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0" fill="none" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="3"/>
+  <path d="M52 196V150Q52 70 200 70Q348 70 348 150V196Z" fill="#46606F"/><path d="M52 150Q52 100 96 86L120 196H52Z" fill="#3A5260"/>
+  <path d="M126 196V158Q126 112 200 112Q274 112 274 158V196Z" fill="#17D3CC"/><path d="M150 196V166Q150 134 200 134Q250 134 250 166V196Z" fill="#7BF0EA" opacity=".8"/>
+  <path d="M176 200H226L218 214H184Z" fill="#0B2A43"/><rect x="192" y="190" width="22" height="10" rx="3" fill="#FF6B57"/>
+</svg>

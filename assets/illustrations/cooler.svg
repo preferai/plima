@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EADFC8"/><stop offset="1" stop-color="#F8F1E2"/></linearGradient></defs>
+  <rect width="400" height="260" fill="url(#sky)"/>
+  <circle cx="332" cy="52" r="22" fill="#FF6B57" opacity=".85"/>
+  <rect y="178" width="400" height="82" fill="#2D7F96"/>
+  <path d="M0 192q25-9 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0" fill="none" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="3"/>
+  <path d="M0 214q25-9 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0" fill="none" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="3"/>
+  <rect x="108" y="116" width="184" height="92" rx="10" fill="#12A3A0"/><rect x="100" y="100" width="200" height="26" rx="9" fill="#0B2A43"/>
+  <path d="M168 100V84Q168 76 176 76H224Q232 76 232 84V100" stroke="#0B2A43" stroke-width="8" fill="none"/><rect x="124" y="140" width="152" height="8" rx="4" fill="#FFFFFF" opacity=".4"/>
+  <rect x="176" y="156" width="20" height="20" rx="4" fill="#FFFFFF" opacity=".85"/><rect x="204" y="162" width="16" height="16" rx="4" fill="#FFFFFF" opacity=".7"/>
+</svg>
